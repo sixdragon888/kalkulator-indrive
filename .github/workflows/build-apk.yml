@@ -39,10 +39,12 @@ jobs:
         run: unzip -o 00_INDRIVE_BARU_UPLOAD_GITHUB_1_DES_2026.zip
 
       - name: Build APK
-        run: gradle assembleDebug
+                  run: |
+            cd Kalkulator_inDrive_Android_Project
+            gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Kalkulator-inDrive-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: Kalkulator_inDrive_Android_Project/app/build/outputs/apk/debug/app-debug.apk

@@ -36,7 +36,7 @@ jobs:
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0" "platform-tools"
 
       - name: Extract Android project
-        run: unzip -o Kalkulator_inDrive_Android_Project.zip -d .
+        run: unzip -o 00_INDRIVE_BARU_UPLOAD_GITHUB_1_DES_2026.zip
 
       - name: Build APK
         run: gradle assembleDebug
